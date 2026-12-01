@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Appointment | HAiro</title>
+  <link rel="stylesheet" href="booking.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="navbar">
+  <a href="index.html" class="logo brand-with-logo">
+    <img src="hairo logo.png" alt="HAiro Logo" class="brand-logo-img" style="width: 45px;">
+    <span>HA<span>i</span>ro.</span>
+  </a>
+
+  <nav class="nav-links" id="navLinks">
+    <a href="index.html">Beranda</a>
+    <a href="explore.html">Jelajahi</a>
+    <a href="index.html#services">Layanan</a>
+    <a href="index.html#how-it-works">Cara Kerja</a>
+  </nav>
+
+  <a href="explore.html" class="nav-button">Kembali Jelajahi</a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">☰</button>
+</header>
+
+<main class="booking-page">
+  <div class="page-heading">
+    <a href="salon-detail.html" class="back-link">← Kembali ke detail salon</a>
+    <p class="eyebrow">YOUR NEXT LOOK STARTS HERE</p>
+    <h1>Book your appointment.</h1>
+    <p>Lengkapi detail booking dan pilih waktu yang paling cocok untukmu.</p>
+  </div>
+
+  <div class="booking-layout">
+    <form class="booking-form" id="bookingForm">
+
+      <section class="form-section">
+        <div class="section-heading">
+          <span class="step-number">01</span>
+          <div>
+            <h2>Pilih layanan</h2>
+            <p>Tentukan layanan yang ingin kamu pesan.</p>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="service">Layanan</label>
+          <select id="service" required>
+            <option value="">Pilih layanan</option>
+            <option value="Signature Haircut" data-price="85000">Signature Haircut — Rp85.000</option>
+            <option value="Wash & Styling" data-price="60000">Wash & Styling — Rp60.000</option>
+            <option value="Hair Treatment" data-price="120000">Hair Treatment — Rp120.000</option>
+            <option value="Cut & Treatment" data-price="175000">Cut & Treatment — Rp175.000</option>
+          </select>
+        </div>
+      </section>
+
+      <section class="form-section">
+        <div class="section-heading">
+          <span class="step-number">02</span>
+          <div>
+            <h2>Pilih stylist</h2>
+            <p>Pilih stylist yang akan menangani rambutmu.</p>
+          </div>
+        </div>
+
+        <div class="stylist-options">
+          <label class="stylist-option">
+            <input type="radio" name="stylist" value="Alex" required>
+            <span class="stylist-card">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200" alt="Alex">
+              <span class="stylist-name">Alex</span>
+              <small>Senior Barber</small>
+            </span>
+          </label>
+
+          <label class="stylist-option">
+            <input type="radio" name="stylist" value="Maya">
+            <span class="stylist-card">
+              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200" alt="Maya">
+              <span class="stylist-name">Maya</span>
+              <small>Hair Stylist</small>
+            </span>
+          </label>
+
+          <label class="stylist-option">
+            <input type="radio" name="stylist" value="Rio">
+            <span class="stylist-card">
+              <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=200" alt="Rio">
+              <span class="stylist-name">Rio</span>
+              <small>Hair Specialist</small>
+            </span>
+          </label>
+        </div>
+      </section>
+
+      <section class="form-section">
+        <div class="section-heading">
+          <span class="step-number">03</span>
+          <div>
+            <h2>Tanggal dan waktu</h2>
+            <p>Pilih jadwal kunjunganmu.</p>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="date">Tanggal appointment</label>
+          <input type="date" id="date" required>
+        </div>
+
+        <div class="field">
+          <label>Pilih waktu</label>
+          <div class="time-options">
+            <label><input type="radio" name="time" value="10:00" required><span>10:00</span></label>
+            <label><input type="radio" name="time" value="11:00"><span>11:00</span></label>
+            <label><input type="radio" name="time" value="13:00"><span>13:00</span></label>
+            <label><input type="radio" name="time" value="14:00"><span>14:00</span></label>
+            <label><input type="radio" name="time" value="15:00"><span>15:00</span></label>
+            <label><input type="radio" name="time" value="16:00"><span>16:00</span></label>
+          </div>
+        </div>
+      </section>
+
+      <section class="form-section">
+        <div class="section-heading">
+          <span class="step-number">04</span>
+          <div>
+            <h2>Informasi pelanggan</h2>
+            <p>Masukkan informasi untuk kebutuhan appointment.</p>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="customerName">Nama lengkap</label>
+          <input type="text" id="customerName" placeholder="Masukkan nama lengkap" required>
+        </div>
+
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="nama@email.com" required>
+        </div>
+
+        <div class="field">
+          <label for="phone">Nomor telepon</label>
+          <input type="tel" id="phone" placeholder="08xxxxxxxxxx" required>
+        </div>
+
+        <div class="field">
+          <label for="notes">Catatan tambahan <span>(Opsional)</span></label>
+          <textarea id="notes" rows="3" placeholder="Ada permintaan khusus?"></textarea>
+        </div>
+      </section>
+
+      <button type="submit" class="confirm-button">
+        Confirm Booking <span>→</span>
+      </button>
+    </form>
+
+    <aside class="booking-summary">
+      <div class="summary-image">
+        <img id="summarySalonImage" src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?w=900" alt="Salon photo">
+      </div>
+
+      <div class="summary-content">
+        <p class="summary-label">YOUR APPOINTMENT</p>
+        <h3 id="summarySalonName">The Common Room</h3>
+        <p class="salon-location" id="summarySalonLocation">Kemang, South Jakarta</p>
+
+        <div class="summary-divider"></div>
+
+        <div class="summary-row">
+          <span>Layanan</span>
+          <strong id="summaryService">Belum dipilih</strong>
+        </div>
+
+        <div class="summary-row">
+          <span>Harga</span>
+          <strong id="summaryPrice">Rp0</strong>
+        </div>
+
+        <div class="summary-divider"></div>
+
+        <div class="total-row">
+          <span>Total</span>
+          <strong id="summaryTotal">Rp0</strong>
+        </div>
+
+        <p class="summary-note">Harga yang ditampilkan merupakan harga simulasi untuk kebutuhan demo HAiro.</p>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer class="footer">
+  <a href="index.html" class="logo brand-with-logo">
+    <img src="hairo logo.png" alt="HAiro Logo" class="brand-logo-img footer-logo-img" style="width: 45px;">
+    <span>HA<span>i</span>ro.</span>
+  </a>
+  <p>Find Your Style. Book Your Time.</p>
+  <small>© 2026 HAiro. All rights reserved.</small>
+</footer>
+
+<script src="booking.js"></script>
+</body>
+</html>
